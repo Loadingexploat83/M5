@@ -3,7 +3,7 @@ import Article from "./componentes/article"
 function App() {
 
   return (
-    <>
+    <div className="bg-[url('/src/assets/spaceBG.png')]">
 
       <header className="border rounded m-1.5 p-2 flex text-center">
         DAMMIT THEY REACHED SPACE
@@ -12,7 +12,6 @@ function App() {
 
         <div> Enemigos</div>
         <section className="flex">
-          
           <Article
             imgSrc="./src/assets/enemies/SpaceBeaver(1).png"
             title="Castor Común"
@@ -62,7 +61,7 @@ function App() {
           />  
         </section>
       </main>
-    </>
+    </div>
   )
 }
 
