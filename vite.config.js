@@ -1,11 +1,11 @@
-import react from '@vitejs/plugin-react'
+// 2. vite.config.js — registrar el plugin
 import { defineConfig } from 'vite'
+import react from '@vitejs/plugin-react'
+import tailwindcss from '@tailwindcss/vite'
 
-// https://vite.dev/config/
 export default defineConfig({
-  devtools: {
-    // Remove this `apply` property to enable devtools for build as well
-    apply: 'serve',
-  },
-  plugins: [react()],
+  plugins: [
+    react(),
+    tailwindcss(), // el plugin de Tailwind v4
+  ],
 })
