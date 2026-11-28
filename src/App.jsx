@@ -67,8 +67,8 @@ function App() {
         </span>
 
         <nav className="hidden md:flex gap-6 text-sm font-medium">
-          <a href="#enemigos" className="hover::text-naranja"> Enemigos</a>
-          <a href="#powerups" className="hover::text-naranja"> PowerUps</a>
+          <a href="#enemigos" className="hover:text-naranja"> Enemigos</a>
+          <a href="#powerups" className="hover:text-naranja"> PowerUps</a>
         </nav>
         <button
           onClick={() => setOscuro(!oscuro)}
@@ -79,30 +79,33 @@ function App() {
       </div>
       </header>
 
-      <main>
+      <main className="max-w-6xl mx-auto px-4 pb-16 space-y-12">
 
-        <div className="justify-"> Enemigos</div>
-        <section className={BaseSectionCSS}>
-          {ENEMIGOS.map((item) => 
-            <Article key={item.title}
-              imgSrc={item.imgSrc}
-              title={item.title}
-              description={item.description}
-            />
-          )}
+        <section id="enemigos">
+          <h2 className="text-2xl font-bold mb-4"> Enemigos </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5">
+            {ENEMIGOS.map((item) => 
+              <Article key={item.title}
+                imgSrc={item.imgSrc}
+                title={item.title}
+                description={item.description}
+              />
+            )}
+          </div>
         </section>
 
-        <div> Power Ups
-        <section className={BaseSectionCSS}>
-          {POWERUPS.map((item) => 
-            <Article key={item.title}
-              imgSrc={item.imgSrc}
-              title={item.title}
-              description={item.description}
-            />
-          )}
+        <section id="powerups">
+                    <h2 className="text-2xl font-bold mb-4"> Power Ups </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5">
+            {POWERUPS.map((item) => 
+              <Article key={item.title}
+                imgSrc={item.imgSrc}
+                title={item.title}
+                description={item.description}
+              />
+            )}
+          </div>
         </section>
-        </div>
       </main>
     </div>
     
