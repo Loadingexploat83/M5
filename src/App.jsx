@@ -84,7 +84,7 @@ function App() {
         <div className="justify-"> Enemigos</div>
         <section className={BaseSectionCSS}>
           {ENEMIGOS.map((item) => 
-            <Article key={item.titulo}
+            <Article key={item.title}
               imgSrc={item.imgSrc}
               title={item.title}
               description={item.description}
@@ -95,7 +95,7 @@ function App() {
         <div> Power Ups
         <section className={BaseSectionCSS}>
           {POWERUPS.map((item) => 
-            <Article key={item.titulo}
+            <Article key={item.title}
               imgSrc={item.imgSrc}
               title={item.title}
               description={item.description}
