@@ -1,2 +1,13 @@
 /* 3. src/index.css — una sola línea, ¡eso es todo! */
 @import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+    --color-espacio: #090d1e;
+    --color-naranja: #ff5722;
+    --color-cian: #00e5ff;
+
+
+
+}
