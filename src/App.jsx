@@ -1,5 +1,7 @@
 import Article from "./componentes/article"
 
+const BaseSectionCSS = "flex flex-wrap border rounded m-3"
+
 function App() {
 
   return (
@@ -10,12 +12,16 @@ function App() {
       </header>
       <main>
 
+        
+
+        
         <div> Enemigos</div>
-        <section className="flex">
+        <section className={BaseSectionCSS}>
+          
           <Article
             imgSrc="./src/assets/enemies/SpaceBeaver(1).png"
             title="Castor Común"
-            description="El Castor basico bajara poco a poco por la pantalla mientras dispara proyectiles hacia abajo"
+            description="El Castor basico bajara poco a poco por la pantalla mientras dispara proyectiles hacia abajo."
           />
 
           <Article
@@ -37,7 +43,7 @@ function App() {
         </section>
 
         <div> Power Ups</div>
-        <section className="flex">
+        <section className={BaseSectionCSS}>
           <Article
             imgSrc="./src/assets/PU/canonPU.png"
             title="Canon PU"
@@ -46,7 +52,7 @@ function App() {
           <Article
             imgSrc="./src/assets/PU/BackUpPU(1).png"
             title="BackUp PU"
-            description="Al equiparte el backUp un conejito de acompañara y disparara proyectiles a tu lado"
+            description="Al equiparte el backUp un conejito de acompañara y disparara proyectiles a tu lado."
           />
 
           <Article
@@ -59,6 +65,8 @@ function App() {
             title="Missile PU"
             description="Al equiparte el misil, cada vez que dispares lanzaras un proyectile adicional"
           />  
+
+
         </section>
       </main>
     </div>
