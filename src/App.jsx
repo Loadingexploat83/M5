@@ -1,4 +1,6 @@
 import Article from "./componentes/article"
+import { useState } from "react";
+import './App.css'
 
 const BaseSectionCSS = "grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5"
 const ENEMIGOS = [
@@ -48,19 +50,37 @@ const POWERUPS = [
   }
 ]
 
+
+
 function App() {
+  const [oscuro, setOscuro] = useState(true);
 
   return (
-    <div className="bg-[url('/src/assets/spaceBG.png')] bg-cover">
+    <div className={oscuro ? "dark" : ""}>
+      
+    <div className="min-h-screen bg-slate-100 bg-[url('/src/assets/spaceBG.png')] bg-cover bg-center bg-fixed text-slate-900 dark:text-white">
 
-      <header className="border rounded m-1.5 p-2 flex justify-center bg-gray-300/40">
-        DAMMIT THEY REACHED SPACE
+      <header className="border rounded m-1.5 p-2 bg-white/80 backdrop-blur-md dark:border-white/15  dark:bg-espacio/80 ">
+      <div className="max-w-6xl mx-auto px-4 h-16 flex items-center justify-between">
+        <span className="font-extrabold tracking-wide text-naranja dark:text-cian">
+              DAMMIT THEY REACHED SPACE
+        </span>
+
+        <nav className="hidden md:flex gap-6 text-sm font-medium">
+          <a href="#enemigos" className="hover::text-naranja"> Enemigos</a>
+          <a href="#powerups" className="hover::text-naranja"> PowerUps</a>
+        </nav>
+        <button
+          onClick={() => setOscuro(!oscuro)}
+          className="px-3 py-1.5 rounded cursor-pointer dark:border-white/25"
+          > 
+            {oscuro ? "Claro" : "Oscuro"}
+        </button>
+      </div>
       </header>
+
       <main>
 
-        
-
-        
         <div className="justify-"> Enemigos</div>
         <section className={BaseSectionCSS}>
           {ENEMIGOS.map((item) => 
@@ -84,6 +104,8 @@ function App() {
         </section>
         </div>
       </main>
+    </div>
+    
     </div>
   )
 }
