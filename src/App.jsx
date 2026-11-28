@@ -1,6 +1,6 @@
 import Article from "./componentes/article"
 
-const BaseSectionCSS = "flex flex-wrap border rounded m-3"
+const BaseSectionCSS = "grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5"
 const ENEMIGOS = [
   {imgSrc:"./src/assets/enemies/SpaceBeaver(1).png", title: "Castor Común", description:"El Castor basico bajara poco a poco por la pantalla mientras dispara proyectiles hacia abajo."},
 
@@ -72,7 +72,7 @@ function App() {
           )}
         </section>
 
-        <div> Power Ups</div>
+        <div> Power Ups
         <section className={BaseSectionCSS}>
           {POWERUPS.map((item) => 
             <Article key={item.titulo}
@@ -82,6 +82,7 @@ function App() {
             />
           )}
         </section>
+        </div>
       </main>
     </div>
   )
