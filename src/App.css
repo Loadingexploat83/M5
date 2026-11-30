@@ -1,4 +1,4 @@
-/* 3. src/index.css — una sola línea, ¡eso es todo! */
+
 @import "tailwindcss";
 
 @custom-variant dark (&:where(.dark, .dark *));

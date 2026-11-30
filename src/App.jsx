@@ -2,7 +2,6 @@ import Article from "./componentes/article"
 import { useState } from "react";
 import './App.css'
 
-const BaseSectionCSS = "grid grid-cols-1 md:grid-cols-2 xl:grid-cols-4 gap-5"
 const ENEMIGOS = [
   {imgSrc:"./src/assets/enemies/SpaceBeaver(1).png", title: "Castor Común", description:"El Castor basico bajara poco a poco por la pantalla mientras dispara proyectiles hacia abajo."},
 
@@ -12,7 +11,7 @@ const ENEMIGOS = [
     description:"Cuando el castor explosivo aparece en la escena, este se pondra a perseguri al jugador activamente, si este consigue acercarse lo suficiente empezara un countdown el cual terminara con el explotando."
   },
   {
-    imgSrc:"./src/assets/enemies/CastorXer_atacando.png",
+    imgSrc:"./src/assets/enemies/castorXer_atacando.png",
     title:"CastorXer",
     description:"Cuando el CastorXer aparece en escena, atacara al jugador con veloces proyectiles que apareceran desde los laterales de la escena."
           
@@ -34,7 +33,7 @@ const POWERUPS = [
       description:"Al equiparte el cañon tus proyectiles haran el doble de daño."    
   },
   {
-    imgSrc:"./src/assets/PU/BackUpPU(1).png",
+    imgSrc:"./src/assets/PU/BackupPU(1).png",
     title:"BackUp PU",
     description:"Al equiparte el backUp un conejito de acompañara y disparara proyectiles a tu lado."      
   },
